@@ -43,4 +43,4 @@ All data stays in the browser on the user's device; nothing is sent to a server.
 
 ## Author
 
-**Abdirahman Abdifatah Mohamed** – [@xcmc1990-design](https://github.com/xcmc1990-design)
+**Abdifatah Mohamed Abdirahman** – [@xcmc1990-design](https://github.com/xcmc1990-design)
